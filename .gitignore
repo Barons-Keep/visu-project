@@ -22,6 +22,10 @@ yyp/shaders/**/*.vsh
 # Tracks should be commited to https://github.com/Barons-Keep/visu-track
 yyp/datafiles/track/*
 
+yyp/datafiles/test/*
+
+yyp/datafiles/lang/*
+
 # Exclude devtools
 yyp/datafiles/README.md
 yyp/datafiles/log.sh

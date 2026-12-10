@@ -103,6 +103,21 @@ if [[ "$EDITOR_ENABLED" == false ]]; then
   done
 fi
 
+# install lang in yyp
+echo -e "\n🔧 Install lang folder\n======================="
+rm -rf ./yyp/datafiles/lang
+LANG_HOME=$(realpath "$MAIN_HOME/datafiles/lang/")
+cp -r $VERBOSE ./gm_modules/core/resource/datafiles/lang/* $LANG_HOME
+cp -r $VERBOSE ./gm_modules/visu/resource/datafiles/lang/* $LANG_HOME
+list_directory $LANG_HOME
+
+# install test in yyp
+echo -e "\n🔧 Install test folder\n======================="
+rm -rf ./yyp/datafiles/test
+TEST_HOME=$(realpath "$MAIN_HOME/datafiles/test/")
+cp -r $VERBOSE ./gm_modules/core/resource/datafiles/test/* $TEST_HOME
+cp -r $VERBOSE ./gm_modules/visu/resource/datafiles/test/* $TEST_HOME
+list_directory $TEST_HOME
 
 # install track in yyp
 echo -e "\n🔧 Install track folder\n======================="

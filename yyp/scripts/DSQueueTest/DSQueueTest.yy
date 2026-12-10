@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DSQueueTest",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DSQueueTest",
+  "parent":{
+    "name":"collection",
+    "path":"folders/module/core/test/collection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

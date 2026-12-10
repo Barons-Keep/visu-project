@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DSMapTest",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DSMapTest",
+  "parent":{
+    "name":"collection",
+    "path":"folders/module/core/test/collection.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
