@@ -6,7 +6,7 @@
   "name":"ShaderGaussianBlur2Pass",
   "parent":{
     "name":"shader_gaussian_blur_2pass",
-    "path":"folders/module/core/shader/screen/shader_gaussian_blur_2pass.yy",
+    "path":"folders/module/core/resource/shader/screen/shader_gaussian_blur_2pass.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
