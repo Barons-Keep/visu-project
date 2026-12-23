@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shader_gaussian_blur_2pass",
+  "name":"shader_gaussian_blur_2pass",
+  "parent":{
+    "name":"shader_gaussian_blur_2pass",
+    "path":"folders/module/core/shader/screen/shader_gaussian_blur_2pass.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
